@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chameleon Astrolabe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="game-header">
+      <h1>CHAMELEON ASTROLABE</h1>
+      <p class="subtitle">Shift the Pigments. Align the Stars. Survive the Jungle.</p>
+    </header>
+
+    <section class="canvas-wrapper" aria-label="Game Arena">
+      <canvas id="gameCanvas" width="1000" height="600"></canvas>
+    </section>
+
+    <section class="controls-panel" aria-label="Controls and Instructions">
+      <div class="controls-list">
+        <span><strong>Move:</strong> Arrow Keys / WASD</span>
+        <span><strong>Shift Pigment:</strong> 1 / 2 / 3 or Space</span>
+        <span><strong>Align / Pulse:</strong> Enter / Click</span>
+        <span><strong>Pause / Restart:</strong> P / R</span>
+      </div>
+      <p class="instructions">
+        Match your chameleon&apos;s pigment to incoming jungle hazards and celestial rings, align the astrolabe stars, and survive as the tempo rises.
+      </p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
